@@ -1,0 +1,19 @@
+# 비밀 값 (절대 커밋하지 않기)
+.env
+*.keystore
+local.properties
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Android / Gradle
+.gradle/
+build/
+captures/
+.idea/
+*.iml
+.DS_Store
