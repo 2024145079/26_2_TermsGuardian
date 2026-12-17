@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TermsGuardian</string>
+    <string name="accessibility_label">TermsGuardian 약관 감지</string>
+    <string name="accessibility_description">다른 앱이나 웹사이트에서 약관 페이지에 들어가면 알려 줍니다. 화면의 글자는 약관 여부 판단에만 기기 안에서 사용하며, 사용자가 [분석하기]를 누른 경우에만 약관 원문을 분석 서버로 보냅니다. 화면을 녹화하지 않습니다.</string>
+</resources>
